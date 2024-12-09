@@ -39,7 +39,8 @@ Fanpy's design is inspired by the FANCI framework, featuring a modular structure
 2. **Wavefunction Module:** Manages various wavefunction ansatz.
 3. **Objective Module:** Constructs optimization objectives for parameter fitting.
 4. **Solver Module:** Solves the defined optimization problems.
-5. **Tools Module:** Provides utility functions for pre- and post-processing.
+5. **Tools Module:** Provides general utility functions to build new wavefunctions.
+6. **Analysis Module:** Contains post-processing tools, such as extracting data from results and properties.
 
 This modularity offers two key benefits:
 - **Flexibility:** Combine wavefunction ansatz and methods in a "sandbox-like" environment.
