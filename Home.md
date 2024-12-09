@@ -9,6 +9,8 @@ Fanpy is a free, open-source, and cross-platform Python 3 library designed for a
 
 The adoption of the FANCI framework provides a highly modular structure to Fanpy, resulting in five modules: Hamiltonian, Wavefunction, Objective, Solver, and Tools. This modular structure offers two significant advantages. Firstly, it enables a ‘sandbox-like’ approach to handling various combinations of wavefunction ansatz and different methods. Secondly, it simplifies the transition from the theoretical formulation of a method to its practical implementation.
 
+<img width="592" alt="Fanpy-Modules" src="https://github.com/user-attachments/assets/cebbaeab-4f04-4ad8-a1a3-97d45fa2598d">
+
 ### Publications
 
 For detailed information about the mathematical formulation, please take a look at the [FANCI publication](https://doi.org/10.1016/j.comptc.2021.113187).
