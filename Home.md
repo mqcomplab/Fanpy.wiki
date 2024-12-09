@@ -81,13 +81,10 @@ For detailed insights into Fanpy's mathematical and theoretical foundations, ref
 
 ## Next Steps
 
-### Getting Started with Fanpy:
-- [Installation Guide](link-to-installation-page)
-- [Tutorials](link-to-tutorials)
-
-### Contributing:
-We welcome contributions! Please see our [Contributing Guidelines](link-to-contributing-guide) for more information.
+### Getting Started with Fanpy
+- [Installation Guide](https://github.com/mqcomplab/Fanpy/wiki/Installation)
+- [Getting Started](https://github.com/mqcomplab/Fanpy/wiki/Getting-Started)
 
 ### Questions or Feedback?
 
-Feel free to open an issue on our [GitHub repository](https://github.com/your-repo/fanpy) or contact us directly through the [Miranda Quintana Group](https://quintana.chem.ufl.edu/).
+Feel free to open an issue on our [GitHub repository](https://github.com/mqcomplab/fanpy) or contact us directly through the [Miranda Quintana Group](https://quintana.chem.ufl.edu/).
