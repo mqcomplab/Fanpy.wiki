@@ -33,7 +33,7 @@ Fanpy empowers researchers to develop, implement, and test novel electronic stru
 
 ## How Does Fanpy Work? The Modular Structure of Fanpy
 
-Fanpy's design is inspired by the FANCI framework, featuring a modular structure with five key components:
+Fanpy's design is inspired by the FANCI framework, featuring a modular structure with six key components:
 
 1. **Hamiltonian Module:** Defines the system's energy and properties.
 2. **Wavefunction Module:** Manages various wavefunction ansatz.
@@ -42,12 +42,33 @@ Fanpy's design is inspired by the FANCI framework, featuring a modular structure
 5. **Tools Module:** Provides general utility functions to build new wavefunctions.
 6. **Analysis Module:** Contains post-processing tools, such as extracting data from results and properties.
 
+![Fanpy Modules](https://github.com/user-attachments/assets/cebbaeab-4f04-4ad8-a1a3-97d45fa2598d)
+*Figure: Overview of Fanpy's Modular Structure.*
+
 This modularity offers two key benefits:
 - **Flexibility:** Combine wavefunction ansatz and methods in a "sandbox-like" environment.
 - **Ease of Development:** Streamline the process of implementing new theories and algorithms.
 
-![Fanpy Modules](https://github.com/user-attachments/assets/cebbaeab-4f04-4ad8-a1a3-97d45fa2598d)
-*Figure: Overview of Fanpy's Modular Structure.*
+Additionally, Fanpy offers an **Interface Module** that enables seamless integration with other quantum chemistry packages. This integration facilitates the import of various quantities, including one- and two-electron integrals, molecular orbitals, and electronic energies.
+
+## How to use Fanpy for quantum chemistry calculations?
+
+An usual Fanpy calculation involves the following steps:
+
+1. **Prepare Input Data:** Provide the one- and two-electron integrals, which define the quantum system of interest.
+
+2. **Define Core Components:** Use the Wavefunction and Hamiltonian modules to specify the wavefunction ansatz and system properties.
+
+3. **Set Up the Objective:** Combine the wavefunction and Hamiltonian to define the Objective, which encapsulates the optimization problem.
+
+4. **Solve the Problem:** Employ the Solver module to optimize the Objective and obtain results, including the FANCI parameters and energies.
+
+5. **Analyze Results:** Use the Analysis tools to extract, organize, and interpret the results, facilitating a deeper understanding of the computed properties.
+
+This structured workflow ensures a seamless transition from input preparation to data analysis.
+
+![Fanpy Workflow](https://github.com/user-attachments/assets/af32e366-2da5-4fef-b26b-88369f6ddfcf)
+*Figure: General Fanpy Workflow for Quantum Chemistry Calculations.*
 
 ## Publications
 
