@@ -1,0 +1,1 @@
+Fanpy is developed by the [Miranda Quintana Group](https://quintana.chem.ufl.edu/).
