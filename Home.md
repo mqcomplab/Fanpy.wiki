@@ -15,8 +15,8 @@ $$
 $$
 
 Here:
-- $ \mathbf{S_m} $ is a set of allowed Slater determinants.
-- $ f(\mathbf{m}, \vec{P}) $ determines the weight of each Slater determinant $ \mathbf{m} $, parameterized by $ \vec{P} $.
+- $$ \mathbf{S_m} $$ is a set of allowed Slater determinants.
+- $$ f(\mathbf{m}, \vec{P}) $$ determines the weight of each Slater determinant $$ \mathbf{m} $$, parameterized by $$ \vec{P} $$.
 
 The FANCI ansatz provides a flexible wavefunction structure applicable to various electronic structure methods, including:
 - **Configuration Interaction (CI)**
