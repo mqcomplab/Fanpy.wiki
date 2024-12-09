@@ -10,13 +10,13 @@ Visit our group website: [Miranda Quintana Group](https://quintana.chem.ufl.edu/
 
 Fanpy is built upon the mathematical framework of the [Flexible Ansatz for N-electron Configuration Interaction (FANCI)](https://doi.org/10.1016/j.comptc.2021.113187):
 
-\[
+$$
 | \Psi_{\mathrm{FANCI}} \rangle = \sum_{\mathbf{m} \in \mathbf{S_m}} f\left( \mathbf{m}, \vec{P} \right) | \mathbf{m} \rangle
-\]
+$$
 
 Here:
-- \( \mathbf{S_m} \) is a set of allowed Slater determinants.
-- \( f(\mathbf{m}, \vec{P}) \) determines the weight of each Slater determinant \( \mathbf{m} \), parameterized by \( \vec{P} \).
+- $ \mathbf{S_m} $ is a set of allowed Slater determinants.
+- $ f(\mathbf{m}, \vec{P}) $ determines the weight of each Slater determinant $ \mathbf{m} $, parameterized by $ \vec{P} $.
 
 The FANCI ansatz provides a flexible wavefunction structure applicable to various electronic structure methods, including:
 - **Configuration Interaction (CI)**
