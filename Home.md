@@ -1,30 +1,71 @@
-# Welcome to the Fanpy wiki!
-**Web: [Miranda Quintana Group](https://quintana.chem.ufl.edu/)**   
+# Welcome to the Fanpy Wiki!
 
-# Getting Started
+Welcome to the official documentation for **Fanpy**, a free, open-source, cross-platform Python 3 library for ab initio electronic structure calculations. Fanpy is a tool designed for researchers and developers exploring novel wavefunction-based approaches to solve chemical problems.
+
+Visit our group website: [Miranda Quintana Group](https://quintana.chem.ufl.edu/).
+
+---
+
 ## What is Fanpy?
 
-Fanpy is a free, open-source, and cross-platform Python 3 library designed for ab initio electronic structure calculations. The Fanpy implementation is based on the mathematical framework called [Flexible Ansatz for N-electron Configuration Interaction (FANCI)](https://doi.org/10.1016/j.comptc.2021.113187). 
+Fanpy is built upon the mathematical framework of the [Flexible Ansatz for N-electron Configuration Interaction (FANCI)](https://doi.org/10.1016/j.comptc.2021.113187):
 
-$$
+\[
 | \Psi_{\mathrm{FANCI}} \rangle = \sum_{\mathbf{m} \in \mathbf{S_m}} f\left( \mathbf{m}, \vec{P} \right) | \mathbf{m} \rangle
-$$
+\]
 
-where $\mathbf{S_m}$ is a set of allowed Slater determinants and $f$ is a function that determines the weight of each Slater determinant, $\mathbf{m}$, using the parameters $\vec{P}$. 
+Here:
+- \( \mathbf{S_m} \) is a set of allowed Slater determinants.
+- \( f(\mathbf{m}, \vec{P}) \) determines the weight of each Slater determinant \( \mathbf{m} \), parameterized by \( \vec{P} \).
 
-The FANCI ansatz offers a general wave-function structure that can be applied to various electronic structure theories, including Configuration Interaction (CI), Coupled-Cluster (CC), Tensor Product States (TPS), and Antisymmetrized Product of Interacting Geminals (APIG) wavefunctions.
+The FANCI ansatz provides a flexible wavefunction structure applicable to various electronic structure methods, including:
+- **Configuration Interaction (CI)**
+- **Coupled-Cluster (CC)**
+- **Tensor Product States (TPS)**
+- **Antisymmetrized Product of Interacting Geminals (APIG)**
 
 ## What is Fanpy for?
 
-Fanpy, a quantum chemistry code, offers tools to aid in developing novel electronic structure ansatz. Unlike other codes that provide well-established quantum methods and theories from the literature or recently developed by the group for a broader audience, Fanpy focuses on providing resources for researchers seeking to build new wavefunctions to solve chemical problems.
+Fanpy empowers researchers to develop, implement, and test novel electronic structure methods. Unlike traditional quantum chemistry software designed for well-established methods, Fanpy offers:
 
-## How Fanpy works? The Modular structure of Fanpy
+- **Customizability:** Design and experiment with new wavefunctions to tackle unique chemical problems.
+- **Research Support:** Transition seamlessly from theoretical formulation to practical implementation.
 
-The FANCI framework provides a highly modular structure to Fanpy, resulting in five modules: Hamiltonian, Wavefunction, Objective, Solver, and Tools. This modular structure offers two significant advantages. Firstly, it enables a ‘sandbox-like’ approach to handling various combinations of wavefunction ansatz and different methods. Secondly, it simplifies the transition from the theoretical formulation of a method to its practical implementation.
+## How Does Fanpy Work? The Modular Structure of Fanpy
 
-<img width="592" alt="Fanpy-Modules" src="https://github.com/user-attachments/assets/cebbaeab-4f04-4ad8-a1a3-97d45fa2598d">
+Fanpy's design is inspired by the FANCI framework, featuring a modular structure with five key components:
 
-# Publications
+1. **Hamiltonian Module:** Defines the system's energy and properties.
+2. **Wavefunction Module:** Manages various wavefunction ansatz.
+3. **Objective Module:** Constructs optimization objectives for parameter fitting.
+4. **Solver Module:** Solves the defined optimization problems.
+5. **Tools Module:** Provides utility functions for pre- and post-processing.
 
-For detailed information about the mathematical formulation, please take a look at the [FANCI publication](https://doi.org/10.1016/j.comptc.2021.113187).
-The official notes of the Fanpy library can be found in [this article](https://doi.org/10.1002/jcc.27034).    
+This modularity offers two key benefits:
+- **Flexibility:** Combine wavefunction ansatz and methods in a "sandbox-like" environment.
+- **Ease of Development:** Streamline the process of implementing new theories and algorithms.
+
+![Fanpy Modules](https://github.com/user-attachments/assets/cebbaeab-4f04-4ad8-a1a3-97d45fa2598d)
+*Figure: Overview of Fanpy's Modular Structure.*
+
+## Publications
+
+For detailed insights into Fanpy's mathematical and theoretical foundations, refer to the following publications:
+
+1. [FANCI: Theoretical Framework](https://doi.org/10.1016/j.comptc.2021.113187).
+2. [Fanpy Library Overview](https://doi.org/10.1002/jcc.27034).
+
+---
+
+## Next Steps
+
+### Getting Started with Fanpy:
+- [Installation Guide](link-to-installation-page)
+- [Tutorials](link-to-tutorials)
+
+### Contributing:
+We welcome contributions! Please see our [Contributing Guidelines](link-to-contributing-guide) for more information.
+
+### Questions or Feedback?
+
+Feel free to open an issue on our [GitHub repository](https://github.com/your-repo/fanpy) or contact us directly through the [Miranda Quintana Group](https://quintana.chem.ufl.edu/).
