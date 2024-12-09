@@ -16,11 +16,11 @@ After installing Miniconda, create a Conda environment to house the Fanpy instal
 
 ```bash
 # Create and initialize a Conda environment for Fanpy
-conda create -n fanpy python
+conda create -n fanpy python=3.9
 conda activate fanpy
 
 # Install packages needed for Fanpy
-conda install numpy scipy pandas cma
+conda install numpy scipy cython pandas cma
 
 # [OPTIONAL]: Install PySCF as an interface to Fanpy
 conda install pyscf
